@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Remote Rust Jobs — 2026
 
-<sub><small>Last updated: Nov 28, 2026 at 19:57 UTC</small></sub>
+<sub><small>Last updated: Nov 29, 2026 at 20:27 UTC</small></sub>
 
 Daily remote Rust jobs curated by Jobs in Rust.
 Updated daily by [Jobs in Rust](https://jobsinrust.com?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs).
@@ -13,9 +13,11 @@ Visit [Jobs in Rust](https://jobsinrust.com?utm_source=github&utm_medium=repo&ut
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
 | **[Mozilla](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-e8f20d9e?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Senior Security GRC Engineer](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-e8f20d9e?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote Spain | Remote | Full Time | Nov 26 |
+| **[Mozilla](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-cdf39a0f?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Senior Security GRC Engineer](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-cdf39a0f?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote Finland | Remote | Full Time | Nov 26 |
 | **[Mozilla](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-4f150372?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Senior Security GRC Engineer](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-4f150372?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote Netherlands | Remote | Full Time | Nov 26 |
 | **[Mozilla](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-d5d32e74?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Senior Security GRC Engineer](https://jobsinrust.com/jobs/mozilla-senior-security-grc-engineer-d5d32e74?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote France | Remote | Full Time | Nov 26 |
 | **[Datadog](https://jobsinrust.com/jobs/datadog-enterprise-sales-engineer-germany-bada3092?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Enterprise Sales Engineer - Germany](https://jobsinrust.com/jobs/datadog-enterprise-sales-engineer-germany-bada3092?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Germany, Remote | Remote | Full Time | Nov 26 |
+| **[Mozilla](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-5fcd7004?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Certificate Authority Program Steward](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-5fcd7004?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote Netherlands | Remote | Full Time | Nov 25 |
 | **[Mozilla](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-1c02f7bb?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Certificate Authority Program Steward](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-1c02f7bb?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote Finland | Remote | Full Time | Nov 25 |
 | **[Mozilla](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-85d9a31d?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Certificate Authority Program Steward](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-85d9a31d?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote Spain | Remote | Full Time | Nov 25 |
 | **[Mozilla](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-839134d6?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | **[Certificate Authority Program Steward](https://jobsinrust.com/jobs/mozilla-certificate-authority-program-steward-839134d6?utm_source=github&utm_medium=repo&utm_campaign=github-remote-rust-jobs)** | Remote France | Remote | Full Time | Nov 25 |
@@ -62,12 +64,12 @@ Visit [Jobs in Rust](https://jobsinrust.com?utm_source=github&utm_medium=repo&ut
 
 ---
 
-**Current Stats:** 47 jobs | 100% remote | 4 companies | 8 salary ranges listed
+**Current Stats:** 49 jobs | 100% remote | 4 companies | 8 salary ranges listed
 _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-11-28 archive](archive/2026-11-28.md)
+- [2026-11-29 archive](archive/2026-11-29.md)
 
 ## About This Repository
 
